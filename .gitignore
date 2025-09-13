@@ -1,0 +1,41 @@
+# .gitignore
+
+# Logs
+*.log
+
+# Dependency directories
+node_modules/
+vendor/
+__pycache__/
+
+# Python environment
+.env
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Coverage reports
+coverage/
+*.cover
+*.coverage
+
+# Test output
+test-results/
